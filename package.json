@@ -1,0 +1,14 @@
+{
+  "name": "mcp-server-template",
+  "version": "1.0.0",
+  "description": "MCP Server Template - Node.js implementation",
+  "main": "js/server.js",
+  "scripts": {
+    "start": "node js/server.js",
+    "test": "node --test js/tests/test_tools.js"
+  },
+  "keywords": ["mcp", "ai", "tools", "server"],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
